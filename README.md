@@ -14,7 +14,7 @@ ${\textsf{\color{#E1C16E} "I'm here, Columbina.."}}$
 </p>
 
 <p align="left">
-${\textsf{\color{#} Call me Sandrone, Haruka, or Haru.}}$
+${\textsf{\color{#C19A6B} Call me Sandrone, Haruka, or Haru.}}$
 <p align="left">
 ${\textsf{\color{#C2B280} I'm 20, birthday is September 6th.}}$
 <p align="left">
